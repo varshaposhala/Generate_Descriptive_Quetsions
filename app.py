@@ -423,7 +423,8 @@ if st.session_state.questions_data is not None and not st.session_state.question
             st.markdown(f"{type_emoji}")
         
         with col_b:
-            st.markdown(f"{row[\"Bloom's Taxonomy Level\"]}")
+            bloom_level = row["Bloom's Taxonomy Level"]
+            st.markdown(f"{bloom_level}")
         
         st.markdown("---")
     
